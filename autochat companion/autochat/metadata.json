@@ -1,0 +1,8 @@
+{
+  "name": "Auto Chat Companion",
+  "description": "An AI-assisted smart chat application with context-aware auto-responses and scheduling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
